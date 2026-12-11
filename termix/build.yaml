@@ -1,6 +1,6 @@
 build_from:
-  amd64: "ghcr.io/termix-ssh/termix:26.10.1"
-  aarch64: "ghcr.io/termix-ssh/termix:26.10.1"
+  amd64: "ghcr.io/termix-ssh/termix:26.12.1"
+  aarch64: "ghcr.io/termix-ssh/termix:26.12.1"
 args:
-  TERMIX_VERSION: "26.10.1"
-  TERMIX_DIGEST: "sha256:3b893227a5a4bb45104b7ba07a7b4520b1b5c571a27eb08a32a7ea7a203712a5"
+  TERMIX_VERSION: "26.12.1"
+  TERMIX_DIGEST: "sha256:5bd2567df887c00d5d066ac282f0ae75ab290f3165ad046d74e2ff8bcd3d79a8"
