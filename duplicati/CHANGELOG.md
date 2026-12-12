@@ -1,5 +1,9 @@
 <!-- https://developers.home-assistant.io/docs/add-ons/presentation#keeping-a-changelog -->
 
+## 1.1.8
+
+- Update Duplicati to v2.4.2.100 (2026-12-12).
+
 ## 1.1.7
 
 - Update Duplicati to v2.4.1.103 (2026-11-20).
